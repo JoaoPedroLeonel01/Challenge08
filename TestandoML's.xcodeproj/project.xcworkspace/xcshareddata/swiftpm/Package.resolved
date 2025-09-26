@@ -1,0 +1,24 @@
+{
+  "originHash" : "8632aa427ce2feec9b5056bde39185d8a1e23e15b1536f6098f125576a51c5f1",
+  "pins" : [
+    {
+      "identity" : "natural-language-model-demodependency",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vini-151/natural-language-model-demoDependency",
+      "state" : {
+        "branch" : "main",
+        "revision" : "88bcdebc48c5188890e78c431737d9e7a6dcafd0"
+      }
+    },
+    {
+      "identity" : "speechtotext",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/CaioMandarino/SpeechToText",
+      "state" : {
+        "branch" : "main",
+        "revision" : "c2c427c94f54aadf52d9d52ddd2390b9c021800c"
+      }
+    }
+  ],
+  "version" : 3
+}

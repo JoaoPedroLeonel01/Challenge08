@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		636EB2502E87160E001C1C31 /* NLModel in Frameworks */ = {isa = PBXBuildFile; productRef = 636EB24F2E87160E001C1C31 /* NLModel */; };
+		63AF7A932E87111E0000563F /* SpeechToText in Frameworks */ = {isa = PBXBuildFile; productRef = 63AF7A922E87111E0000563F /* SpeechToText */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		63AF7A7A2E85E0CE0000563F /* Testepacket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Testepacket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		63AF7A7A2E85E0CE0000563F /* TestandoML's.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TestandoML's.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				636EB2502E87160E001C1C31 /* NLModel in Frameworks */,
+				63AF7A932E87111E0000563F /* SpeechToText in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -40,7 +47,7 @@
 		63AF7A7B2E85E0CE0000563F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				63AF7A7A2E85E0CE0000563F /* Testepacket.app */,
+				63AF7A7A2E85E0CE0000563F /* TestandoML's.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +55,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		63AF7A792E85E0CE0000563F /* Testepacket */ = {
+		63AF7A792E85E0CE0000563F /* TestandoML's */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 63AF7A852E85E0CF0000563F /* Build configuration list for PBXNativeTarget "Testepacket" */;
+			buildConfigurationList = 63AF7A852E85E0CF0000563F /* Build configuration list for PBXNativeTarget "TestandoML's" */;
 			buildPhases = (
 				63AF7A762E85E0CE0000563F /* Sources */,
 				63AF7A772E85E0CE0000563F /* Frameworks */,
@@ -63,11 +70,13 @@
 			fileSystemSynchronizedGroups = (
 				63AF7A7C2E85E0CE0000563F /* Testepacket */,
 			);
-			name = Testepacket;
+			name = "TestandoML's";
 			packageProductDependencies = (
+				63AF7A922E87111E0000563F /* SpeechToText */,
+				636EB24F2E87160E001C1C31 /* NLModel */,
 			);
 			productName = Testepacket;
-			productReference = 63AF7A7A2E85E0CE0000563F /* Testepacket.app */;
+			productReference = 63AF7A7A2E85E0CE0000563F /* TestandoML's.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +94,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 63AF7A752E85E0CE0000563F /* Build configuration list for PBXProject "Testepacket" */;
+			buildConfigurationList = 63AF7A752E85E0CE0000563F /* Build configuration list for PBXProject "TestandoML's" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +103,16 @@
 			);
 			mainGroup = 63AF7A712E85E0CE0000563F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */,
+				636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 63AF7A7B2E85E0CE0000563F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				63AF7A792E85E0CE0000563F /* Testepacket */,
+				63AF7A792E85E0CE0000563F /* TestandoML's */,
 			);
 		};
 /* End PBXProject section */
@@ -313,7 +326,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		63AF7A752E85E0CE0000563F /* Build configuration list for PBXProject "Testepacket" */ = {
+		63AF7A752E85E0CE0000563F /* Build configuration list for PBXProject "TestandoML's" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				63AF7A832E85E0CF0000563F /* Debug */,
@@ -322,7 +335,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		63AF7A852E85E0CF0000563F /* Build configuration list for PBXNativeTarget "Testepacket" */ = {
+		63AF7A852E85E0CF0000563F /* Build configuration list for PBXNativeTarget "TestandoML's" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				63AF7A862E85E0CF0000563F /* Debug */,
@@ -332,6 +345,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vini-151/natural-language-model-demoDependency";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CaioMandarino/SpeechToText";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		636EB24F2E87160E001C1C31 /* NLModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */;
+			productName = NLModel;
+		};
+		63AF7A922E87111E0000563F /* SpeechToText */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */;
+			productName = SpeechToText;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 63AF7A722E85E0CE0000563F /* Project object */;
 }
