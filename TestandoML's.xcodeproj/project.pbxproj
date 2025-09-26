@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		636EB2502E87160E001C1C31 /* NLModel in Frameworks */ = {isa = PBXBuildFile; productRef = 636EB24F2E87160E001C1C31 /* NLModel */; };
 		63AF7A932E87111E0000563F /* SpeechToText in Frameworks */ = {isa = PBXBuildFile; productRef = 63AF7A922E87111E0000563F /* SpeechToText */; };
+		63D49A9C2E872CEA00F96F34 /* NLModel in Frameworks */ = {isa = PBXBuildFile; productRef = 63D49A9B2E872CEA00F96F34 /* NLModel */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,7 +28,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				636EB2502E87160E001C1C31 /* NLModel in Frameworks */,
+				63D49A9C2E872CEA00F96F34 /* NLModel in Frameworks */,
 				63AF7A932E87111E0000563F /* SpeechToText in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -73,7 +73,7 @@
 			name = "TestandoML's";
 			packageProductDependencies = (
 				63AF7A922E87111E0000563F /* SpeechToText */,
-				636EB24F2E87160E001C1C31 /* NLModel */,
+				63D49A9B2E872CEA00F96F34 /* NLModel */,
 			);
 			productName = Testepacket;
 			productReference = 63AF7A7A2E85E0CE0000563F /* TestandoML's.app */;
@@ -105,7 +105,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */,
-				636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */,
+				63D49A9A2E872CEA00F96F34 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 63AF7A7B2E85E0CE0000563F /* Products */;
@@ -269,6 +269,8 @@
 				DEVELOPMENT_TEAM = A98HC555P6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -301,6 +303,8 @@
 				DEVELOPMENT_TEAM = A98HC555P6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -347,14 +351,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/vini-151/natural-language-model-demoDependency";
-			requirement = {
-				branch = main;
-				kind = branch;
-			};
-		};
 		63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/CaioMandarino/SpeechToText";
@@ -363,18 +359,26 @@
 				kind = branch;
 			};
 		};
+		63D49A9A2E872CEA00F96F34 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vini-151/natural-language-model-demoDependency";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		636EB24F2E87160E001C1C31 /* NLModel */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 636EB24E2E87160E001C1C31 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */;
-			productName = NLModel;
-		};
 		63AF7A922E87111E0000563F /* SpeechToText */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 63AF7A912E87111E0000563F /* XCRemoteSwiftPackageReference "SpeechToText" */;
 			productName = SpeechToText;
+		};
+		63D49A9B2E872CEA00F96F34 /* NLModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 63D49A9A2E872CEA00F96F34 /* XCRemoteSwiftPackageReference "natural-language-model-demoDependency" */;
+			productName = NLModel;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
