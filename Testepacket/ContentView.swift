@@ -41,8 +41,6 @@ struct ContentView: View {
             }
             Text(viewModel.transcript)
             
-            Spacer()
-            
             Text(resultados)
         }
         .padding()
